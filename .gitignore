@@ -8,6 +8,7 @@ __pycache__/
 db.sqlite3
 staticfiles/
 media/
+screenshots/
 
 # --- Security & Secrets ---
 # Never commit the actual .env file to version control
