@@ -1,0 +1,21 @@
+# --- Python & Environments ---
+venv_web/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Django Specifics ---
+db.sqlite3
+staticfiles/
+media/
+
+# --- Security & Secrets ---
+# Never commit the actual .env file to version control
+.env
+
+# --- OS & IDE Junk ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
